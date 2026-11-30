@@ -10,8 +10,8 @@
     "timezone": "Europe/Madrid"
   },
   "date": "2026-11-30",
-  "saved_at": "2026-11-30T15:05:30.554323+01:00",
-  "run_id": "20261130_150529",
+  "saved_at": "2026-11-30T17:08:34.945625+01:00",
+  "run_id": "20261130_170834",
   "quality_class": "X",
   "quality_text": "Keine belastbare Berechnung möglich: Vertikalprofil fehlt",
   "complete": false,
@@ -44,7 +44,7 @@
   },
   "attempts": 0,
   "last_attempt": null,
-  "last_auxiliary_attempt": "2026-11-30T15:05:30.554323+01:00",
+  "last_auxiliary_attempt": "2026-11-30T17:08:34.945625+01:00",
   "attempt_reason": "AEMET_CONTINUOUS_ARCHIVE",
   "files": {
     "aemet_data": "aemet_ground.csv",
