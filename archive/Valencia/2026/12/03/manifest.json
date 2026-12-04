@@ -10,8 +10,8 @@
     "timezone": "Europe/Madrid"
   },
   "date": "2026-12-03",
-  "saved_at": "2026-12-04T20:47:30.485606+01:00",
-  "run_id": "20261204_204729",
+  "saved_at": "2026-12-04T23:14:31.716834+01:00",
+  "run_id": "20261204_231431",
   "quality_class": "B",
   "quality_text": "AEMET-Bodenmessung + vertikales Modell-/Archivprofil",
   "complete": true,
@@ -42,7 +42,7 @@
   },
   "attempts": 1,
   "last_attempt": "2026-12-03T23:00:43.952912+01:00",
-  "last_auxiliary_attempt": "2026-12-04T20:47:30.485606+01:00",
+  "last_auxiliary_attempt": "2026-12-04T23:14:31.716834+01:00",
   "attempt_reason": "AEMET_CONTINUOUS_ARCHIVE",
   "files": {
     "aemet_data": "aemet_ground.csv",
