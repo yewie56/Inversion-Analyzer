@@ -10,8 +10,8 @@
     "timezone": "Europe/Madrid"
   },
   "date": "2026-12-18",
-  "saved_at": "2026-12-19T03:12:08.007758+01:00",
-  "run_id": "20261219_031200",
+  "saved_at": "2026-12-19T03:36:08.220223+01:00",
+  "run_id": "20261219_033607",
   "quality_class": "C",
   "quality_text": "Vertikalprofil vorhanden; lokale Bodenmessung für diesen Tag fehlt",
   "complete": true,
@@ -44,8 +44,8 @@
   },
   "attempts": 2,
   "last_attempt": "2026-12-19T03:12:08.007758+01:00",
-  "last_auxiliary_attempt": "2026-12-19T03:12:00.502269+01:00",
-  "attempt_reason": "MISSING_REPAIR",
+  "last_auxiliary_attempt": "2026-12-19T03:36:08.220223+01:00",
+  "attempt_reason": "AEMET_CONTINUOUS_ARCHIVE",
   "files": {
     "aemet_data": null,
     "source_status": "source_status.json",
