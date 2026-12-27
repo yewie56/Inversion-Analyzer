@@ -19,7 +19,7 @@
     "name": "AEMET-Bodenmessung",
     "state": "HTTP_ERROR",
     "message": "AEMET-Anfrage fehlgeschlagen",
-    "last_attempt": "2026-12-27T23:08:38.595188+01:00",
+    "last_attempt": "2026-12-28T00:49:26.909222+01:00",
     "last_success": null,
     "http_status": 401,
     "data_age_minutes": null,
